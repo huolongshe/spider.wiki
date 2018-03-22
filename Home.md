@@ -4,8 +4,4 @@
 
 ### [安装运行](https://github.com/huolongshe/spider/wiki/%E5%AE%89%E8%A3%85%E8%BF%90%E8%A1%8C)
 
-    graph TD;
-        A-->B;
-        A-->C;
-        B-->D;
-        C-->D;
+
